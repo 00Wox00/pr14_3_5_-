@@ -1,0 +1,16 @@
+C:\Users\sasha\source\repos\pr14.4\pr14.4\bin\Debug\net8.0-windows\pr14.4.exe
+C:\Users\sasha\source\repos\pr14.4\pr14.4\bin\Debug\net8.0-windows\pr14.4.deps.json
+C:\Users\sasha\source\repos\pr14.4\pr14.4\bin\Debug\net8.0-windows\pr14.4.runtimeconfig.json
+C:\Users\sasha\source\repos\pr14.4\pr14.4\bin\Debug\net8.0-windows\pr14.4.dll
+C:\Users\sasha\source\repos\pr14.4\pr14.4\bin\Debug\net8.0-windows\pr14.4.pdb
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14._4.Form1.resources
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.csproj.GenerateResource.cache
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.AssemblyInfoInputs.cache
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.AssemblyInfo.cs
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.csproj.CoreCompileInputs.cache
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.dll
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\refint\pr14.4.dll
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.pdb
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\pr14.4.genruntimeconfig.cache
+C:\Users\sasha\source\repos\pr14.4\pr14.4\obj\Debug\net8.0-windows\ref\pr14.4.dll
